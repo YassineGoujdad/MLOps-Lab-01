@@ -1,0 +1,93 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# ==============================
+# Virtual Environments
+# ==============================
+venv/
+venv_mlops/
+.venv/
+env/
+
+# ==============================
+# Data
+# ==============================
+data/raw/
+data/interim/
+data/processed/
+data/external/
+*.csv
+*.parquet
+*.xlsx
+*.jsonl
+
+# ==============================
+# Models
+# ==============================
+models/*
+!models/.gitkeep
+
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# Registry
+# ==============================
+registry/*
+!registry/metadata.json
+!registry/.gitkeep
+
+# ==============================
+# Reports
+# ==============================
+reports/*
+!reports/.gitkeep
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE & OS
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Testing & Coverage
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
