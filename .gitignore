@@ -22,29 +22,12 @@ env/
 # ==============================
 # Data
 # ==============================
-data/raw/
-data/interim/
-data/processed/
-data/external/
-*.csv
-*.parquet
-*.xlsx
-*.jsonl
+
 
 # ==============================
 # Models
 # ==============================
-models/*
-!models/.gitkeep
 
-*.pkl
-*.joblib
-*.h5
-*.keras
-*.pt
-*.pth
-*.onnx
-*.safetensors
 
 # ==============================
 # Logs
@@ -55,15 +38,12 @@ logs/
 # ==============================
 # Registry
 # ==============================
-registry/*
-!registry/metadata.json
-!registry/.gitkeep
+
 
 # ==============================
 # Reports
 # ==============================
-reports/*
-!reports/.gitkeep
+
 
 # ==============================
 # Jupyter Notebook
