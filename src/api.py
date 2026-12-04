@@ -228,6 +228,9 @@ def health() -> dict[str, Any]:
         return {"status": "error", "detail": str(exc)}
 
 
+def modification():
+    print("modd")    
+
 
 @app.post("/predict")
 def predict(req: PredictRequest) -> dict[str, Any]:
