@@ -1,0 +1,5 @@
+outs:
+- md5: 64fd773c0404382dd08098471333eacb
+  size: 3601
+  hash: md5
+  path: churn_model_5fc7bc9dfb0549b2beb38aaafef87867.joblib
